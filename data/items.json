@@ -54,6 +54,22 @@
     }
   },
   {
+    "slug": "adrenalineorb",
+    "name": "Adrenaline Orb",
+    "spriteNum": 660,
+    "description": "Raises holder's Speed by 1 stage if it gets affected by Intimidate. Single use.",
+    "effect": {
+      "naturalGift": null,
+      "fling": {
+        "basePower": 30
+      },
+      "isBerry": false,
+      "isChoice": false
+    },
+    "isMegaStone": false,
+    "megaEvolutions": null
+  },
+  {
     "slug": "aerodactylite",
     "name": "Aerodactylite",
     "spriteNum": 577,
@@ -173,6 +189,22 @@
         "basePower": 10
       },
       "isBerry": true,
+      "isChoice": false
+    },
+    "isMegaStone": false,
+    "megaEvolutions": null
+  },
+  {
+    "slug": "assaultvest",
+    "name": "Assault Vest",
+    "spriteNum": 581,
+    "description": "Holder's Sp. Def is 1.5×, but it can only select damaging moves.",
+    "effect": {
+      "naturalGift": null,
+      "fling": {
+        "basePower": 80
+      },
+      "isBerry": false,
       "isChoice": false
     },
     "isMegaStone": false,
@@ -604,10 +636,42 @@
     }
   },
   {
+    "slug": "choiceband",
+    "name": "Choice Band",
+    "spriteNum": 68,
+    "description": "Holder's Attack is 1.5×, but it can only select the first move it executes.",
+    "effect": {
+      "naturalGift": null,
+      "fling": {
+        "basePower": 10
+      },
+      "isBerry": false,
+      "isChoice": true
+    },
+    "isMegaStone": false,
+    "megaEvolutions": null
+  },
+  {
     "slug": "choicescarf",
     "name": "Choice Scarf",
     "spriteNum": 69,
     "description": "Holder's Speed is 1.5×, but it can only select the first move it executes.",
+    "effect": {
+      "naturalGift": null,
+      "fling": {
+        "basePower": 10
+      },
+      "isBerry": false,
+      "isChoice": true
+    },
+    "isMegaStone": false,
+    "megaEvolutions": null
+  },
+  {
+    "slug": "choicespecs",
+    "name": "Choice Specs",
+    "spriteNum": 70,
+    "description": "Holder's Sp. Atk is 1.5×, but it can only select the first move it executes.",
     "effect": {
       "naturalGift": null,
       "fling": {
@@ -987,6 +1051,23 @@
     }
   },
   {
+    "slug": "flameorb",
+    "name": "Flame Orb",
+    "spriteNum": 145,
+    "description": "At the end of every turn, this item attempts to burn the holder.",
+    "effect": {
+      "naturalGift": null,
+      "fling": {
+        "basePower": 30,
+        "status": "brn"
+      },
+      "isBerry": false,
+      "isChoice": false
+    },
+    "isMegaStone": false,
+    "megaEvolutions": null
+  },
+  {
     "slug": "floettite",
     "name": "Floettite",
     "spriteNum": 562,
@@ -1247,7 +1328,8 @@
     },
     "isMegaStone": true,
     "megaEvolutions": {
-      "greninja": "greninjamega"
+      "greninja": "greninjamega",
+      "greninjabond": "greninjamega"
     }
   },
   {
@@ -1336,6 +1418,24 @@
     },
     "isMegaStone": false,
     "megaEvolutions": null
+  },
+  {
+    "slug": "heatranite",
+    "name": "Heatranite",
+    "spriteNum": 503,
+    "description": "If held by a Heatran, this item allows it to Mega Evolve in battle.",
+    "effect": {
+      "naturalGift": null,
+      "fling": {
+        "basePower": 80
+      },
+      "isBerry": false,
+      "isChoice": false
+    },
+    "isMegaStone": true,
+    "megaEvolutions": {
+      "heatran": "heatranmega"
+    }
   },
   {
     "slug": "heatrock",
@@ -1493,6 +1593,42 @@
     },
     "isMegaStone": false,
     "megaEvolutions": null
+  },
+  {
+    "slug": "latiasite",
+    "name": "Latiasite",
+    "spriteNum": 629,
+    "description": "If held by a Latias, this item allows it to Mega Evolve in battle.",
+    "effect": {
+      "naturalGift": null,
+      "fling": {
+        "basePower": 80
+      },
+      "isBerry": false,
+      "isChoice": false
+    },
+    "isMegaStone": true,
+    "megaEvolutions": {
+      "latias": "latiasmega"
+    }
+  },
+  {
+    "slug": "latiosite",
+    "name": "Latiosite",
+    "spriteNum": 630,
+    "description": "If held by a Latios, this item allows it to Mega Evolve in battle.",
+    "effect": {
+      "naturalGift": null,
+      "fling": {
+        "basePower": 80
+      },
+      "isBerry": false,
+      "isChoice": false
+    },
+    "isMegaStone": true,
+    "megaEvolutions": {
+      "latios": "latiosmega"
+    }
   },
   {
     "slug": "leek",
@@ -1863,6 +1999,22 @@
     "name": "Miracle Seed",
     "spriteNum": 292,
     "description": "Holder's Grass-type attacks have 1.2× power.",
+    "effect": {
+      "naturalGift": null,
+      "fling": {
+        "basePower": 30
+      },
+      "isBerry": false,
+      "isChoice": false
+    },
+    "isMegaStone": false,
+    "megaEvolutions": null
+  },
+  {
+    "slug": "mirrorherb",
+    "name": "Mirror Herb",
+    "spriteNum": 748,
+    "description": "When an opposing Pokemon raises a stat stage, the holder copies it. Single use.",
     "effect": {
       "naturalGift": null,
       "fling": {
@@ -2748,6 +2900,26 @@
     "megaEvolutions": null
   },
   {
+    "slug": "tatsugirinite",
+    "name": "Tatsugirinite",
+    "spriteNum": 513,
+    "description": "If held by a Tatsugiri, this item allows it to Mega Evolve in battle.",
+    "effect": {
+      "naturalGift": null,
+      "fling": {
+        "basePower": 80
+      },
+      "isBerry": false,
+      "isChoice": false
+    },
+    "isMegaStone": true,
+    "megaEvolutions": {
+      "tatsugiri": "tatsugiricurlymega",
+      "tatsugiridroopy": "tatsugiridroopymega",
+      "tatsugiristretchy": "tatsugiristretchymega"
+    }
+  },
+  {
     "slug": "terrainextender",
     "name": "Terrain Extender",
     "spriteNum": 662,
@@ -2756,6 +2928,23 @@
       "naturalGift": null,
       "fling": {
         "basePower": 60
+      },
+      "isBerry": false,
+      "isChoice": false
+    },
+    "isMegaStone": false,
+    "megaEvolutions": null
+  },
+  {
+    "slug": "toxicorb",
+    "name": "Toxic Orb",
+    "spriteNum": 515,
+    "description": "At the end of every turn, this item attempts to badly poison the holder.",
+    "effect": {
+      "naturalGift": null,
+      "fling": {
+        "basePower": 30,
+        "status": "tox"
       },
       "isBerry": false,
       "isChoice": false
@@ -2847,6 +3036,22 @@
         "basePower": 10
       },
       "isBerry": true,
+      "isChoice": false
+    },
+    "isMegaStone": false,
+    "megaEvolutions": null
+  },
+  {
+    "slug": "weaknesspolicy",
+    "name": "Weakness Policy",
+    "spriteNum": 609,
+    "description": "If holder is hit super effectively, raises Attack, Sp. Atk by 2 stages. Single use.",
+    "effect": {
+      "naturalGift": null,
+      "fling": {
+        "basePower": 80
+      },
+      "isBerry": false,
       "isChoice": false
     },
     "isMegaStone": false,

@@ -1,15 +1,15 @@
 {
   "M-C": {
     "mod": "champions",
-    "species": 382,
-    "moves": 515,
-    "abilities": 317,
-    "items": 166
+    "species": 414,
+    "moves": 525,
+    "abilities": 318,
+    "items": 178
   },
   "M-B": {
     "mod": "championsregmb",
     "species": 347,
-    "moves": 515,
+    "moves": 502,
     "abilities": 316,
     "items": 148
   }

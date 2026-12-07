@@ -1554,6 +1554,40 @@
     "description": "Confuses the target."
   },
   {
+    "slug": "conversion",
+    "name": "Conversion",
+    "type": "Normal",
+    "category": "Status",
+    "power": null,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "target": "self",
+    "flags": {
+      "snatch": 1,
+      "metronome": 1
+    },
+    "secondary": null,
+    "description": "Changes user's type to match its first move."
+  },
+  {
+    "slug": "conversion2",
+    "name": "Conversion 2",
+    "type": "Normal",
+    "category": "Status",
+    "power": null,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "target": "normal",
+    "flags": {
+      "bypasssub": 1,
+      "metronome": 1
+    },
+    "secondary": null,
+    "description": "Changes user's type to resist target's last move."
+  },
+  {
     "slug": "copycat",
     "name": "Copycat",
     "type": "Normal",
@@ -1818,6 +1852,25 @@
     "description": "50% chance to lower the target's Defense by 1."
   },
   {
+    "slug": "crushgrip",
+    "name": "Crush Grip",
+    "type": "Normal",
+    "category": "Physical",
+    "power": null,
+    "accuracy": 100,
+    "pp": 5,
+    "priority": 0,
+    "target": "normal",
+    "flags": {
+      "contact": 1,
+      "protect": 1,
+      "mirror": 1,
+      "metronome": 1
+    },
+    "secondary": null,
+    "description": "More power the more HP the target has left."
+  },
+  {
     "slug": "curse",
     "name": "Curse",
     "type": "Ghost",
@@ -2078,6 +2131,20 @@
     "description": "Dives underwater turn 1, strikes turn 2."
   },
   {
+    "slug": "doodle",
+    "name": "Doodle",
+    "type": "Normal",
+    "category": "Status",
+    "power": null,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "target": "adjacentFoe",
+    "flags": {},
+    "secondary": null,
+    "description": "User and ally's Abilities become target's Ability."
+  },
+  {
     "slug": "doubleedge",
     "name": "Double-Edge",
     "type": "Normal",
@@ -2244,6 +2311,23 @@
     },
     "secondary": null,
     "description": "Hits twice. Doubles: Tries to hit each foe once."
+  },
+  {
+    "slug": "dragonenergy",
+    "name": "Dragon Energy",
+    "type": "Dragon",
+    "category": "Special",
+    "power": 150,
+    "accuracy": 100,
+    "pp": 5,
+    "priority": 0,
+    "target": "allAdjacentFoes",
+    "flags": {
+      "protect": 1,
+      "mirror": 1
+    },
+    "secondary": null,
+    "description": "Less power as user's HP decreases. Hits foe(s)."
   },
   {
     "slug": "dragonpulse",
@@ -5200,6 +5284,29 @@
     "description": "100% chance to lower the target's Attack by 1."
   },
   {
+    "slug": "lusterpurge",
+    "name": "Luster Purge",
+    "type": "Psychic",
+    "category": "Special",
+    "power": 95,
+    "accuracy": 100,
+    "pp": 5,
+    "priority": 0,
+    "target": "normal",
+    "flags": {
+      "protect": 1,
+      "mirror": 1,
+      "metronome": 1
+    },
+    "secondary": {
+      "chance": 50,
+      "boosts": {
+        "spd": -1
+      }
+    },
+    "description": "50% chance to lower the target's Sp. Def by 1."
+  },
+  {
     "slug": "machpunch",
     "name": "Mach Punch",
     "type": "Fighting",
@@ -5256,6 +5363,24 @@
     },
     "secondary": null,
     "description": "For 5 turns, all held items have no effect."
+  },
+  {
+    "slug": "magmastorm",
+    "name": "Magma Storm",
+    "type": "Fire",
+    "category": "Special",
+    "power": 100,
+    "accuracy": 75,
+    "pp": 5,
+    "priority": 0,
+    "target": "normal",
+    "flags": {
+      "protect": 1,
+      "mirror": 1,
+      "metronome": 1
+    },
+    "secondary": null,
+    "description": "Traps and damages the target for 4-5 turns."
   },
   {
     "slug": "magneticflux",
@@ -5566,6 +5691,30 @@
     },
     "secondary": null,
     "description": "If hit by special attack, returns double damage."
+  },
+  {
+    "slug": "mistball",
+    "name": "Mist Ball",
+    "type": "Psychic",
+    "category": "Special",
+    "power": 95,
+    "accuracy": 100,
+    "pp": 5,
+    "priority": 0,
+    "target": "normal",
+    "flags": {
+      "protect": 1,
+      "mirror": 1,
+      "metronome": 1,
+      "bullet": 1
+    },
+    "secondary": {
+      "chance": 50,
+      "boosts": {
+        "spa": -1
+      }
+    },
+    "description": "50% chance to lower the target's Sp. Atk by 1."
   },
   {
     "slug": "mistyexplosion",
@@ -5952,6 +6101,22 @@
     },
     "secondary": null,
     "description": "Traps target, lowers Def and SpD by 1 each turn."
+  },
+  {
+    "slug": "orderup",
+    "name": "Order Up",
+    "type": "Dragon",
+    "category": "Physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "target": "normal",
+    "flags": {
+      "protect": 1
+    },
+    "secondary": null,
+    "description": "Curly|Droopy|Stretchy eaten: +1 Atk|Def|Spe."
   },
   {
     "slug": "outrage",
@@ -7155,7 +7320,7 @@
       "chance": 30,
       "volatileStatus": "flinch"
     },
-    "description": "30% chance to make the foe(s) flinch."
+    "description": "20% chance to make the foe(s) flinch."
   },
   {
     "slug": "rocktomb",
@@ -9210,6 +9375,23 @@
       "status": "par"
     },
     "description": "10% chance to paralyze the target."
+  },
+  {
+    "slug": "thundercage",
+    "name": "Thunder Cage",
+    "type": "Electric",
+    "category": "Special",
+    "power": 80,
+    "accuracy": 90,
+    "pp": 15,
+    "priority": 0,
+    "target": "normal",
+    "flags": {
+      "protect": 1,
+      "mirror": 1
+    },
+    "secondary": null,
+    "description": "Traps and damages the target for 4-5 turns."
   },
   {
     "slug": "thunderfang",

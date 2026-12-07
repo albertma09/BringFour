@@ -2094,6 +2094,32 @@
     "weightKg": 42.3
   },
   {
+    "slug": "cobalion",
+    "name": "Cobalion",
+    "spriteId": "cobalion",
+    "nationalDex": 638,
+    "types": [
+      "Steel",
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 91,
+      "atk": 90,
+      "def": 129,
+      "spa": 90,
+      "spd": 72,
+      "spe": 108
+    },
+    "abilities": {
+      "0": "justified"
+    },
+    "isMega": false,
+    "isBuildable": true,
+    "baseFormSlug": null,
+    "requiredItemSlug": null,
+    "weightKg": 250
+  },
+  {
     "slug": "cofagrigus",
     "name": "Cofagrigus",
     "spriteId": "cofagrigus",
@@ -2306,6 +2332,31 @@
     "weightKg": 18
   },
   {
+    "slug": "cryogonal",
+    "name": "Cryogonal",
+    "spriteId": "cryogonal",
+    "nationalDex": 615,
+    "types": [
+      "Ice"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 50,
+      "def": 50,
+      "spa": 95,
+      "spd": 135,
+      "spe": 105
+    },
+    "abilities": {
+      "0": "levitate"
+    },
+    "isMega": false,
+    "isBuildable": true,
+    "baseFormSlug": null,
+    "requiredItemSlug": null,
+    "weightKg": 148
+  },
+  {
     "slug": "decidueye",
     "name": "Decidueye",
     "spriteId": "decidueye",
@@ -2493,6 +2544,33 @@
     "baseFormSlug": null,
     "requiredItemSlug": null,
     "weightKg": 4
+  },
+  {
+    "slug": "dondozo",
+    "name": "Dondozo",
+    "spriteId": "dondozo",
+    "nationalDex": 977,
+    "types": [
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 150,
+      "atk": 100,
+      "def": 115,
+      "spa": 65,
+      "spd": 65,
+      "spe": 35
+    },
+    "abilities": {
+      "0": "unaware",
+      "1": "oblivious",
+      "H": "waterveil"
+    },
+    "isMega": false,
+    "isBuildable": true,
+    "baseFormSlug": null,
+    "requiredItemSlug": null,
+    "weightKg": 220
   },
   {
     "slug": "dragalge",
@@ -3157,6 +3235,34 @@
     "weightKg": 108.8
   },
   {
+    "slug": "flamigo",
+    "name": "Flamigo",
+    "spriteId": "flamigo",
+    "nationalDex": 973,
+    "types": [
+      "Flying",
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 82,
+      "atk": 115,
+      "def": 74,
+      "spa": 75,
+      "spd": 64,
+      "spe": 90
+    },
+    "abilities": {
+      "0": "scrappy",
+      "1": "tangledfeet",
+      "H": "costar"
+    },
+    "isMega": false,
+    "isBuildable": true,
+    "baseFormSlug": null,
+    "requiredItemSlug": null,
+    "weightKg": 37
+  },
+  {
     "slug": "flapple",
     "name": "Flapple",
     "spriteId": "flapple",
@@ -3312,6 +3418,32 @@
     "baseFormSlug": null,
     "requiredItemSlug": null,
     "weightKg": 10
+  },
+  {
+    "slug": "flygon",
+    "name": "Flygon",
+    "spriteId": "flygon",
+    "nationalDex": 330,
+    "types": [
+      "Ground",
+      "Dragon"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 100,
+      "def": 80,
+      "spa": 80,
+      "spd": 80,
+      "spe": 100
+    },
+    "abilities": {
+      "0": "levitate"
+    },
+    "isMega": false,
+    "isBuildable": true,
+    "baseFormSlug": null,
+    "requiredItemSlug": null,
+    "weightKg": 82
   },
   {
     "slug": "forretress",
@@ -4195,6 +4327,34 @@
     "weightKg": 39
   },
   {
+    "slug": "grafaiai",
+    "name": "Grafaiai",
+    "spriteId": "grafaiai",
+    "nationalDex": 945,
+    "types": [
+      "Poison",
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 63,
+      "atk": 95,
+      "def": 65,
+      "spa": 80,
+      "spd": 72,
+      "spe": 110
+    },
+    "abilities": {
+      "0": "unburden",
+      "1": "poisontouch",
+      "H": "prankster"
+    },
+    "isMega": false,
+    "isBuildable": true,
+    "baseFormSlug": null,
+    "requiredItemSlug": null,
+    "weightKg": 27.2
+  },
+  {
     "slug": "grapploct",
     "name": "Grapploct",
     "spriteId": "grapploct",
@@ -4245,6 +4405,32 @@
     "isMega": false,
     "isBuildable": true,
     "baseFormSlug": null,
+    "requiredItemSlug": null,
+    "weightKg": 40
+  },
+  {
+    "slug": "greninjabond",
+    "name": "Greninja-Bond",
+    "spriteId": "greninja-bond",
+    "nationalDex": 658,
+    "types": [
+      "Water",
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 72,
+      "atk": 95,
+      "def": 67,
+      "spa": 103,
+      "spd": 71,
+      "spe": 122
+    },
+    "abilities": {
+      "0": "battlebond"
+    },
+    "isMega": false,
+    "isBuildable": true,
+    "baseFormSlug": "greninja",
     "requiredItemSlug": null,
     "weightKg": 40
   },
@@ -4301,6 +4487,33 @@
     "baseFormSlug": null,
     "requiredItemSlug": null,
     "weightKg": 61
+  },
+  {
+    "slug": "grumpig",
+    "name": "Grumpig",
+    "spriteId": "grumpig",
+    "nationalDex": 326,
+    "types": [
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 45,
+      "def": 65,
+      "spa": 90,
+      "spd": 110,
+      "spe": 80
+    },
+    "abilities": {
+      "0": "thickfat",
+      "1": "owntempo",
+      "H": "gluttony"
+    },
+    "isMega": false,
+    "isBuildable": true,
+    "baseFormSlug": null,
+    "requiredItemSlug": null,
+    "weightKg": 71.5
   },
   {
     "slug": "gyarados",
@@ -4436,6 +4649,59 @@
     "baseFormSlug": "hawlucha",
     "requiredItemSlug": "hawluchanite",
     "weightKg": 25
+  },
+  {
+    "slug": "heatran",
+    "name": "Heatran",
+    "spriteId": "heatran",
+    "nationalDex": 485,
+    "types": [
+      "Fire",
+      "Steel"
+    ],
+    "baseStats": {
+      "hp": 91,
+      "atk": 90,
+      "def": 106,
+      "spa": 130,
+      "spd": 106,
+      "spe": 77
+    },
+    "abilities": {
+      "0": "flashfire",
+      "H": "flamebody"
+    },
+    "isMega": false,
+    "isBuildable": true,
+    "baseFormSlug": null,
+    "requiredItemSlug": null,
+    "weightKg": 430
+  },
+  {
+    "slug": "heatranmega",
+    "name": "Heatran-Mega",
+    "spriteId": "heatran-mega",
+    "nationalDex": 485,
+    "types": [
+      "Fire",
+      "Steel"
+    ],
+    "baseStats": {
+      "hp": 91,
+      "atk": 120,
+      "def": 106,
+      "spa": 175,
+      "spd": 141,
+      "spe": 67
+    },
+    "abilities": {
+      "0": "watercompaction"
+    },
+    "isMega": true,
+    "isBuildable": true,
+    "baseFormSlug": "heatran",
+    "requiredItemSlug": "heatranite",
+    "weightKg": 570
   },
   {
     "slug": "heliolisk",
@@ -4894,6 +5160,32 @@
     "weightKg": 100
   },
   {
+    "slug": "kecleon",
+    "name": "Kecleon",
+    "spriteId": "kecleon",
+    "nationalDex": 352,
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "atk": 90,
+      "def": 70,
+      "spa": 60,
+      "spd": 120,
+      "spe": 40
+    },
+    "abilities": {
+      "0": "colorchange",
+      "H": "protean"
+    },
+    "isMega": false,
+    "isBuildable": true,
+    "baseFormSlug": null,
+    "requiredItemSlug": null,
+    "weightKg": 22
+  },
+  {
     "slug": "kingambit",
     "name": "Kingambit",
     "spriteId": "kingambit",
@@ -5031,6 +5323,110 @@
     "baseFormSlug": null,
     "requiredItemSlug": null,
     "weightKg": 96.3
+  },
+  {
+    "slug": "latias",
+    "name": "Latias",
+    "spriteId": "latias",
+    "nationalDex": 380,
+    "types": [
+      "Dragon",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 80,
+      "def": 90,
+      "spa": 110,
+      "spd": 130,
+      "spe": 110
+    },
+    "abilities": {
+      "0": "levitate"
+    },
+    "isMega": false,
+    "isBuildable": true,
+    "baseFormSlug": null,
+    "requiredItemSlug": null,
+    "weightKg": 40
+  },
+  {
+    "slug": "latiasmega",
+    "name": "Latias-Mega",
+    "spriteId": "latias-mega",
+    "nationalDex": 380,
+    "types": [
+      "Dragon",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 100,
+      "def": 120,
+      "spa": 140,
+      "spd": 150,
+      "spe": 110
+    },
+    "abilities": {
+      "0": "levitate"
+    },
+    "isMega": true,
+    "isBuildable": true,
+    "baseFormSlug": "latias",
+    "requiredItemSlug": "latiasite",
+    "weightKg": 52
+  },
+  {
+    "slug": "latios",
+    "name": "Latios",
+    "spriteId": "latios",
+    "nationalDex": 381,
+    "types": [
+      "Dragon",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 90,
+      "def": 80,
+      "spa": 130,
+      "spd": 110,
+      "spe": 110
+    },
+    "abilities": {
+      "0": "levitate"
+    },
+    "isMega": false,
+    "isBuildable": true,
+    "baseFormSlug": null,
+    "requiredItemSlug": null,
+    "weightKg": 60
+  },
+  {
+    "slug": "latiosmega",
+    "name": "Latios-Mega",
+    "spriteId": "latios-mega",
+    "nationalDex": 381,
+    "types": [
+      "Dragon",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 130,
+      "def": 100,
+      "spa": 160,
+      "spd": 120,
+      "spe": 110
+    },
+    "abilities": {
+      "0": "levitate"
+    },
+    "isMega": true,
+    "isBuildable": true,
+    "baseFormSlug": "latios",
+    "requiredItemSlug": "latiosite",
+    "weightKg": 70
   },
   {
     "slug": "leafeon",
@@ -7025,6 +7421,33 @@
     "weightKg": 0.4
   },
   {
+    "slug": "porygonz",
+    "name": "Porygon-Z",
+    "spriteId": "porygonz",
+    "nationalDex": 474,
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 85,
+      "atk": 80,
+      "def": 70,
+      "spa": 135,
+      "spd": 75,
+      "spe": 90
+    },
+    "abilities": {
+      "0": "adaptability",
+      "1": "download",
+      "H": "analytic"
+    },
+    "isMega": false,
+    "isBuildable": true,
+    "baseFormSlug": null,
+    "requiredItemSlug": null,
+    "weightKg": 34
+  },
+  {
     "slug": "primarina",
     "name": "Primarina",
     "spriteId": "primarina",
@@ -7287,6 +7710,159 @@
     "baseFormSlug": null,
     "requiredItemSlug": null,
     "weightKg": 102.5
+  },
+  {
+    "slug": "regice",
+    "name": "Regice",
+    "spriteId": "regice",
+    "nationalDex": 378,
+    "types": [
+      "Ice"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 50,
+      "def": 100,
+      "spa": 100,
+      "spd": 200,
+      "spe": 50
+    },
+    "abilities": {
+      "0": "clearbody",
+      "H": "icebody"
+    },
+    "isMega": false,
+    "isBuildable": true,
+    "baseFormSlug": null,
+    "requiredItemSlug": null,
+    "weightKg": 175
+  },
+  {
+    "slug": "regidrago",
+    "name": "Regidrago",
+    "spriteId": "regidrago",
+    "nationalDex": 895,
+    "types": [
+      "Dragon"
+    ],
+    "baseStats": {
+      "hp": 200,
+      "atk": 100,
+      "def": 50,
+      "spa": 100,
+      "spd": 50,
+      "spe": 80
+    },
+    "abilities": {
+      "0": "dragonsmaw"
+    },
+    "isMega": false,
+    "isBuildable": true,
+    "baseFormSlug": null,
+    "requiredItemSlug": null,
+    "weightKg": 200
+  },
+  {
+    "slug": "regieleki",
+    "name": "Regieleki",
+    "spriteId": "regieleki",
+    "nationalDex": 894,
+    "types": [
+      "Electric"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 100,
+      "def": 50,
+      "spa": 100,
+      "spd": 50,
+      "spe": 200
+    },
+    "abilities": {
+      "0": "transistor"
+    },
+    "isMega": false,
+    "isBuildable": true,
+    "baseFormSlug": null,
+    "requiredItemSlug": null,
+    "weightKg": 145
+  },
+  {
+    "slug": "regigigas",
+    "name": "Regigigas",
+    "spriteId": "regigigas",
+    "nationalDex": 486,
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 110,
+      "atk": 160,
+      "def": 110,
+      "spa": 80,
+      "spd": 110,
+      "spe": 100
+    },
+    "abilities": {
+      "0": "slowstart"
+    },
+    "isMega": false,
+    "isBuildable": true,
+    "baseFormSlug": null,
+    "requiredItemSlug": null,
+    "weightKg": 420
+  },
+  {
+    "slug": "regirock",
+    "name": "Regirock",
+    "spriteId": "regirock",
+    "nationalDex": 377,
+    "types": [
+      "Rock"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 100,
+      "def": 200,
+      "spa": 50,
+      "spd": 100,
+      "spe": 50
+    },
+    "abilities": {
+      "0": "clearbody",
+      "H": "sturdy"
+    },
+    "isMega": false,
+    "isBuildable": true,
+    "baseFormSlug": null,
+    "requiredItemSlug": null,
+    "weightKg": 230
+  },
+  {
+    "slug": "registeel",
+    "name": "Registeel",
+    "spriteId": "registeel",
+    "nationalDex": 379,
+    "types": [
+      "Steel"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 75,
+      "def": 150,
+      "spa": 75,
+      "spd": 150,
+      "spe": 50
+    },
+    "abilities": {
+      "0": "clearbody",
+      "H": "lightmetal"
+    },
+    "isMega": false,
+    "isBuildable": true,
+    "baseFormSlug": null,
+    "requiredItemSlug": null,
+    "weightKg": 205
   },
   {
     "slug": "reuniclus",
@@ -8086,6 +8662,32 @@
     "baseFormSlug": null,
     "requiredItemSlug": null,
     "weightKg": 63
+  },
+  {
+    "slug": "seviper",
+    "name": "Seviper",
+    "spriteId": "seviper",
+    "nationalDex": 336,
+    "types": [
+      "Poison"
+    ],
+    "baseStats": {
+      "hp": 73,
+      "atk": 100,
+      "def": 60,
+      "spa": 100,
+      "spd": 60,
+      "spe": 65
+    },
+    "abilities": {
+      "0": "shedskin",
+      "H": "infiltrator"
+    },
+    "isMega": false,
+    "isBuildable": true,
+    "baseFormSlug": null,
+    "requiredItemSlug": null,
+    "weightKg": 52.5
   },
   {
     "slug": "sharpedo",
@@ -9086,6 +9688,165 @@
     "weightKg": 24.5
   },
   {
+    "slug": "tatsugiri",
+    "name": "Tatsugiri",
+    "spriteId": "tatsugiri",
+    "nationalDex": 978,
+    "types": [
+      "Dragon",
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 68,
+      "atk": 50,
+      "def": 60,
+      "spa": 120,
+      "spd": 95,
+      "spe": 82
+    },
+    "abilities": {
+      "0": "commander",
+      "H": "stormdrain"
+    },
+    "isMega": false,
+    "isBuildable": true,
+    "baseFormSlug": null,
+    "requiredItemSlug": null,
+    "weightKg": 8
+  },
+  {
+    "slug": "tatsugiricurlymega",
+    "name": "Tatsugiri-Curly-Mega",
+    "spriteId": "tatsugiri-curlymega",
+    "nationalDex": 978,
+    "types": [
+      "Dragon",
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 68,
+      "atk": 65,
+      "def": 90,
+      "spa": 135,
+      "spd": 125,
+      "spe": 92
+    },
+    "abilities": {
+      "0": "specialorder"
+    },
+    "isMega": false,
+    "isBuildable": true,
+    "baseFormSlug": "tatsugiri",
+    "requiredItemSlug": "tatsugirinite",
+    "weightKg": 24
+  },
+  {
+    "slug": "tatsugiridroopy",
+    "name": "Tatsugiri-Droopy",
+    "spriteId": "tatsugiri-droopy",
+    "nationalDex": 978,
+    "types": [
+      "Dragon",
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 68,
+      "atk": 50,
+      "def": 60,
+      "spa": 120,
+      "spd": 95,
+      "spe": 82
+    },
+    "abilities": {
+      "0": "commander",
+      "H": "stormdrain"
+    },
+    "isMega": false,
+    "isBuildable": true,
+    "baseFormSlug": "tatsugiri",
+    "requiredItemSlug": null,
+    "weightKg": 8
+  },
+  {
+    "slug": "tatsugiridroopymega",
+    "name": "Tatsugiri-Droopy-Mega",
+    "spriteId": "tatsugiri-droopymega",
+    "nationalDex": 978,
+    "types": [
+      "Dragon",
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 68,
+      "atk": 65,
+      "def": 90,
+      "spa": 135,
+      "spd": 125,
+      "spe": 92
+    },
+    "abilities": {
+      "0": "specialorder"
+    },
+    "isMega": false,
+    "isBuildable": true,
+    "baseFormSlug": "tatsugiri",
+    "requiredItemSlug": "tatsugirinite",
+    "weightKg": 24
+  },
+  {
+    "slug": "tatsugiristretchy",
+    "name": "Tatsugiri-Stretchy",
+    "spriteId": "tatsugiri-stretchy",
+    "nationalDex": 978,
+    "types": [
+      "Dragon",
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 68,
+      "atk": 50,
+      "def": 60,
+      "spa": 120,
+      "spd": 95,
+      "spe": 82
+    },
+    "abilities": {
+      "0": "commander",
+      "H": "stormdrain"
+    },
+    "isMega": false,
+    "isBuildable": true,
+    "baseFormSlug": "tatsugiri",
+    "requiredItemSlug": null,
+    "weightKg": 8
+  },
+  {
+    "slug": "tatsugiristretchymega",
+    "name": "Tatsugiri-Stretchy-Mega",
+    "spriteId": "tatsugiri-stretchymega",
+    "nationalDex": 978,
+    "types": [
+      "Dragon",
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 68,
+      "atk": 65,
+      "def": 90,
+      "spa": 135,
+      "spd": 125,
+      "spe": 92
+    },
+    "abilities": {
+      "0": "specialorder"
+    },
+    "isMega": false,
+    "isBuildable": true,
+    "baseFormSlug": "tatsugiri",
+    "requiredItemSlug": "tatsugirinite",
+    "weightKg": 24
+  },
+  {
     "slug": "tauros",
     "name": "Tauros",
     "spriteId": "tauros",
@@ -9244,6 +10005,32 @@
     "baseFormSlug": "terapagos",
     "requiredItemSlug": null,
     "weightKg": 16
+  },
+  {
+    "slug": "terrakion",
+    "name": "Terrakion",
+    "spriteId": "terrakion",
+    "nationalDex": 639,
+    "types": [
+      "Rock",
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 91,
+      "atk": 129,
+      "def": 90,
+      "spa": 72,
+      "spd": 90,
+      "spe": 108
+    },
+    "abilities": {
+      "0": "justified"
+    },
+    "isMega": false,
+    "isBuildable": true,
+    "baseFormSlug": null,
+    "requiredItemSlug": null,
+    "weightKg": 260
   },
   {
     "slug": "thievul",
@@ -9893,6 +10680,32 @@
     "baseFormSlug": null,
     "requiredItemSlug": null,
     "weightKg": 18.6
+  },
+  {
+    "slug": "virizion",
+    "name": "Virizion",
+    "spriteId": "virizion",
+    "nationalDex": 640,
+    "types": [
+      "Grass",
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 91,
+      "atk": 90,
+      "def": 72,
+      "spa": 90,
+      "spd": 129,
+      "spe": 108
+    },
+    "abilities": {
+      "0": "justified"
+    },
+    "isMega": false,
+    "isBuildable": true,
+    "baseFormSlug": null,
+    "requiredItemSlug": null,
+    "weightKg": 200
   },
   {
     "slug": "vivillon",
@@ -10618,6 +11431,32 @@
     "baseFormSlug": null,
     "requiredItemSlug": null,
     "weightKg": 95.1
+  },
+  {
+    "slug": "zangoose",
+    "name": "Zangoose",
+    "spriteId": "zangoose",
+    "nationalDex": 335,
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 73,
+      "atk": 115,
+      "def": 60,
+      "spa": 60,
+      "spd": 60,
+      "spe": 90
+    },
+    "abilities": {
+      "0": "immunity",
+      "H": "toxicboost"
+    },
+    "isMega": false,
+    "isBuildable": true,
+    "baseFormSlug": null,
+    "requiredItemSlug": null,
+    "weightKg": 40.3
   },
   {
     "slug": "zoroark",
