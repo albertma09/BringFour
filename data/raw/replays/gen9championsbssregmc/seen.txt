@@ -19575,3 +19575,7 @@ smogtours-gen9championsbssregmc-999204
 smogtours-gen9championsbssregmc-1000151
 smogtours-gen9championsbssregmc-1000150
 smogtours-gen9championsbssregmc-1000149
+smogtours-gen9championsbssregmc-1001405
+smogtours-gen9championsbssregmc-1001404
+smogtours-gen9championsbssregmc-1001402
+smogtours-gen9championsbssregmc-1001401
